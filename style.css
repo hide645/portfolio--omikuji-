@@ -1,0 +1,25 @@
+.omikuji-box {
+  text-align: center;
+  margin-top: 50px;
+}
+
+#btn {
+  background: #d4af37;
+  color: #111;
+  padding: 12px 20px;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#btn:hover {
+  background: #b8922c;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 28px;
+  color: #d4af37;
+  letter-spacing: 4px;
+}
